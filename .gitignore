@@ -1,5 +1,6 @@
 .env
 client_secret_*.json
+MT2026119*
 backend/target/
 frontend/node_modules/
 frontend/dist/

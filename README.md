@@ -16,7 +16,7 @@ Enterprise Software Development (CSE513B) Mini Project implementing slice **3.4 
 | **#1c & #1d** | Google OAuth with RBAC (`Admin` & `Normal User`) using separate emails | `ADMIN`: `pcaps.personal@gmail.com` · `FACULTY` (Normal User): `praful0124@gmail.com` |
 | **#1e & #1f** | Full error handling beyond happy path (no `500` on expected errors) | `@RestControllerAdvice` in [GlobalExceptionHandler.java](file:///C:/IIITB/ESD%20project/backend/src/main/java/com/iiitb/erp/exception/GlobalExceptionHandler.java), Bean Validation, room/faculty clash detection, capacity checks, horizontal access checks |
 | **#2** | Single PDF with Class Diagram, OR Mapping, SQL Scripts | [Deliverable_2_Database_Design.pdf](file:///C:/IIITB/ESD%20project/deliverables/Deliverable_2_Database_Design.pdf) and SQL scripts in [database/](file:///C:/IIITB/ESD%20project/database) |
-| **#3** | Demo flows + Viva architecture modification guide | [VIVA_NOTES.md](file:///C:/IIITB/ESD%20project/docs/VIVA_NOTES.md) |
+| **#3** | End-to-end demo flows, architecture & API report | [MT2026069- ESD Project Report.pdf](MT2026069-%20ESD%20Project%20Report.pdf) |
 
 ---
 
@@ -50,8 +50,7 @@ ESD project/
 │       └── pages/                        # LoginPage, OAuthCallbackPage, FacultyDashboardPage, AdminDashboardPage
 ├── deliverables/
 │   └── Deliverable_2_Database_Design.pdf # Conceptual UML + OR Mapping + SQL Scripts (Single PDF)
-├── docs/
-│   └── VIVA_NOTES.md                     # Detailed demo script & viva modification guide
+├── MT2026069- ESD Project Report.pdf     # Full formal project report PDF
 ├── .env.example                          # Environment template
 └── README.md
 ```
